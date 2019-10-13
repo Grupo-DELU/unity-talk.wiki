@@ -19,7 +19,7 @@ Postmortems
 Books
 Webpages
 
-## Bibliography
+## Bibliografia
 
 1. [Preproduction Blueprint: How to Plan Game Environments & Level Designs (1st Edition, 2016) - Alex Galuzin][1]
 2. [Production Pipeline Fundamentals for Film and Games (1st Edition, 2014) - Renee Dunlop][2]
