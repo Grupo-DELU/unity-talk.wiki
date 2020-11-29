@@ -1,0 +1,2 @@
+- Crear un juego from scratch, sin game engine. Solo librerias y/o frameworks.
+- Mostrar pasos step by step de comportamientos del juego
